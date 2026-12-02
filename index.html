@@ -8,6 +8,7 @@
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>try{if(localStorage.getItem('aerzon-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
 <style>
 .ico{width:19px;height:19px;flex:none;display:inline-block}
 .soc a{gap:9px;transition:border-color .2s,background .2s,color .2s}
@@ -15,6 +16,51 @@
 .soc a.fb{border-color:rgba(24,119,242,.55)}.soc a.fb:hover{border-color:#1877f2;background:rgba(24,119,242,.18);color:#fff}
 .ci svg.brand-svg{stroke:none;fill:none;width:26px;height:26px}
 .bulk{display:inline-block;margin-top:10px;padding:4px 9px;border:1px solid var(--gd);background:rgba(245,184,46,.14);color:var(--gd)}
+.ab-txt{font-size:16px;line-height:1.7;color:#d3e0f5;margin:0}
+
+/* Theme Toggle Button */
+.nv-r{display:flex;align-items:center;gap:8px;flex:none}
+.nv .sm{padding:10px 14px}
+.tbtn{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;background:rgba(62,224,255,.12);border:1px solid var(--ln);color:var(--gd);cursor:pointer;padding:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);transition:transform .2s,border-color .2s,background .2s}
+.tbtn:hover{border-color:var(--cy);transform:translateY(-2px)}
+.tbtn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tbtn .i-m{display:none}
+
+/* Cool Blueprint (Day Theme) */
+html[data-theme="light"]{--bg:#f2f7fc;--pn:#ffffff;--ln:rgba(19,88,201,.24);--bl:#1560d4;--cy:#0077c8;--gd:#c97a00;--mu:#435875;--wh:#081733}
+html[data-theme="light"] body::before{background:radial-gradient(circle at 20% 10%,rgba(47,128,255,.14),transparent 45%),radial-gradient(circle at 85% 70%,rgba(0,153,229,.10),transparent 40%),linear-gradient(rgba(19,88,201,.065) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(19,88,201,.065) 1px,transparent 1px) 0 0/40px 40px}
+html[data-theme="light"] .tbtn{background:#fff;color:#0077c8;box-shadow:0 4px 12px rgba(8,23,51,.08)}
+html[data-theme="light"] .tbtn .i-s{display:none}
+html[data-theme="light"] .tbtn .i-m{display:block}
+html[data-theme="light"] h1{background:linear-gradient(100deg,#081733 10%,#0077c8 55%,#2f80ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(19,88,201,.16))}
+html[data-theme="light"] .ey{background:rgba(19,88,201,.08)}
+html[data-theme="light"] .lead,html[data-theme="light"] .ab-txt{color:#2c405c}
+html[data-theme="light"] .bg1{background:#f5b82e;color:#201500}
+html[data-theme="light"] .bg2{background:#1560d4;color:#fff}
+html[data-theme="light"] .bg3{background:rgba(19,88,201,.1);color:#081733}
+html[data-theme="light"] .mq{background:rgba(19,88,201,.06)}
+html[data-theme="light"] .st,html[data-theme="light"] .ci,html[data-theme="light"] .qf{box-shadow:0 6px 20px rgba(8,23,51,.06)}
+html[data-theme="light"] .st b{text-shadow:none}
+html[data-theme="light"] .cd{background:linear-gradient(160deg,#ffffff,#eaf3fc);box-shadow:0 8px 22px rgba(8,23,51,.06)}
+html[data-theme="light"] .cd:hover{box-shadow:0 10px 26px rgba(19,88,201,.15)}
+html[data-theme="light"] .cd .n{color:rgba(19,88,201,.28)}
+html[data-theme="light"] .bulk{background:rgba(245,184,46,.16);border-color:#c97a00;color:#9e5f00}
+html[data-theme="light"] .tr span{background:#fff}
+html[data-theme="light"] .es{background:linear-gradient(160deg,#ffffff,#eaf3fc);box-shadow:0 8px 24px rgba(8,23,51,.06)}
+html[data-theme="light"] .es label{color:#2c405c}
+html[data-theme="light"] .es label b{color:#081733}
+html[data-theme="light"] .ro div{background:rgba(19,88,201,.05)}
+html[data-theme="light"] .lg{border:1px solid var(--ln);box-shadow:0 8px 24px rgba(8,23,51,.07)}
+html[data-theme="light"] .qf input,html[data-theme="light"] .qf select,html[data-theme="light"] .qf textarea,html[data-theme="light"] .ddb{background:#f4f8fc;color:#081733}
+html[data-theme="light"] .ddl{background:#ffffff;box-shadow:0 12px 28px rgba(8,23,51,.14)}
+html[data-theme="light"] .ddl li{color:#2c405c}
+html[data-theme="light"] .ddl li:hover,html[data-theme="light"] .ddl li:focus{background:rgba(19,88,201,.08);color:#081733}
+html[data-theme="light"] .ddl li[aria-selected=true]{background:rgba(245,184,46,.16);color:#081733}
+html[data-theme="light"] .soc a{background:#fff;color:#081733}
+html[data-theme="light"] .soc a.ig:hover{background:rgba(225,48,108,.1);color:#c12058}
+html[data-theme="light"] .soc a.fb:hover{background:rgba(24,119,242,.1);color:#1877f2}
+html[data-theme="light"] .bar{background:rgba(242,247,252,.95)}
+html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
 </style>
 </head>
 <body>
@@ -39,7 +85,13 @@
   <nav class="nv">
     <div class="br"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 34L17 5h6l13 29h-7L20 14 11 34z" fill="url(#ag)"/><path d="M2 28C14 24 26 16 38 10" stroke="#f5b82e" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>AERZON</b><small>ENGINEERED AIRFLOW</small></div></div>
     <div class="lk tk"><a href="#services">Services</a><a href="#work">Our work</a><a href="#process">Process</a><a href="#size">Duct size</a><a href="#contact">Contact</a></div>
-    <a class="btn bg1 sm" href="tel:+919266959593">Call Now</a>
+    <div class="nv-r">
+      <button type="button" class="tbtn" id="thBtn" aria-label="Switch day or night theme" title="Switch Day / Night Theme">
+        <svg class="i-s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="i-m" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="btn bg1 sm" href="tel:+919266959593">Call Now</a>
+    </div>
   </nav>
   <div class="hero">
     <div>
@@ -66,8 +118,8 @@
   <div class="st cut rv" style="--d:.16s"><b>All India</b><small>Projects &amp; Supply</small></div>
   <div class="st cut rv" style="--d:.24s"><b>Pan India</b><small>Delivery &amp; Installation</small></div>
 </div></div>
-</header>
-<main>
+  </header>
+  <main>
 <section id="services"><div class="w">
   <div class="eb tk rv">What we do</div>
   <h2 class="rv">Complete <em>air</em><br>engineering</h2>
@@ -152,7 +204,7 @@
   <h2 class="rv">Your trusted partner<br>in <em>HVAC solutions</em></h2>
   <div class="ab">
     <div class="lg rv"><img src="images/logo-aerzon.jpg" alt="Aerzon Engineered Air Flow logo, since 2013, 13 years of experience in HVAC and ducting works"></div>
-    <div class="rv"><p style="font-size:16px;line-height:1.7;color:#d3e0f5;margin:0">Since 2013, Aerzon Engineered Airflow has served clients across All India—specialising first in HVAC &amp; ducting contracting, AC duct &amp; commercial chimney manufacturing, GI/MS/SS sheet work, duct insulation and air washer machines, alongside nationwide bulk supply of plastic air coolers.</p>
+    <div class="rv"><p class="ab-txt">Since 2013, Aerzon Engineered Airflow has served clients across All India—specialising first in HVAC &amp; ducting contracting, AC duct &amp; commercial chimney manufacturing, GI/MS/SS sheet work, duct insulation and air washer machines, alongside nationwide bulk supply of plastic air coolers.</p>
     <div class="tr tk"><span>Quality</span><span>Innovation</span><span>Efficiency</span></div></div>
   </div>
 </div></section>
@@ -180,12 +232,29 @@
     </div>
   </div>
 </div></section>
- </main>
-<footer class="ft"><div class="w">Aerzon Engineered Airflow &#183; All India HVAC &amp; Ducting &#183; Plastic Air Coolers (Bulk Only)<br>Nationwide Fabrication, Supply &amp; Installation &#183; GI, MS &amp; SS Sheet Work<br><span class="tk" style="color:var(--gd)">Quality &#183; Innovation &#183; Efficiency</span></div></footer>
+  </main>
+  <footer class="ft"><div class="w">Aerzon Engineered Airflow &#183; All India HVAC &amp; Ducting &#183; Plastic Air Coolers (Bulk Only)<br>Nationwide Fabrication, Supply &amp; Installation &#183; GI, MS &amp; SS Sheet Work<br><span class="tk" style="color:var(--gd)">Quality &#183; Innovation &#183; Efficiency</span></div></footer>
 <div class="bar"><a class="btn bg1 sm" href="tel:+919266959593">Call</a><a class="btn bg2 sm" href="https://wa.me/919266959593" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-wa"/></svg>WhatsApp</a></div>
 
 <div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="btn bg3 sm x" id="lx">Close</button><img id="li" alt=""><p id="lc"></p><div class="nx"><button class="btn bg3 sm" id="lp">Prev</button><button class="btn bg3 sm" id="ln">Next</button></div></div>
 
 <script src="js/script.js" defer></script>
+<script>
+(function(){
+  var btn=document.getElementById('thBtn');
+  if(!btn)return;
+  btn.addEventListener('click',function(){
+    var root=document.documentElement;
+    var isLight=root.getAttribute('data-theme')==='light';
+    if(isLight){
+      root.removeAttribute('data-theme');
+      try{localStorage.setItem('aerzon-theme','dark');}catch(e){}
+    }else{
+      root.setAttribute('data-theme','light');
+      try{localStorage.setItem('aerzon-theme','light');}catch(e){}
+    }
+  });
+})();
+</script>
 </body>
 </html>
