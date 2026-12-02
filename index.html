@@ -18,6 +18,19 @@
 .bulk{display:inline-block;margin-top:10px;padding:4px 9px;border:1px solid var(--gd);background:rgba(245,184,46,.14);color:var(--gd)}
 .ab-txt{font-size:16px;line-height:1.7;color:#d3e0f5;margin:0}
 
+/* Expandable Service Cards */
+.sv{align-items:start}
+.cd{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.cd-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.cd-row b{margin:0}
+.cd svg.cd-ch{width:20px;height:20px;flex:none;stroke:var(--cy);stroke-width:2;transition:transform .25s ease,stroke .25s ease}
+.cd.open{border-color:var(--cy)}
+.cd.open svg.cd-ch{transform:rotate(180deg);stroke:var(--gd)}
+.cd-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+.cd-b>div{overflow:hidden}
+.cd-b p{padding-top:10px}
+.cd.open .cd-b{grid-template-rows:1fr}
+
 /* Theme Toggle Button */
 .nv-r{display:flex;align-items:center;gap:8px;flex:none}
 .nv .sm{padding:10px 14px}
@@ -116,20 +129,51 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
   <div class="st cut rv"><b>2013</b><small>Serving since</small></div>
   <div class="st cut rv" style="--d:.08s"><b><span id="yr">13</span>+</b><small>Years of experience</small></div>
   <div class="st cut rv" style="--d:.16s"><b>All India</b><small>Projects &amp; Supply</small></div>
-  <div class="st cut rv" style="--d:.24s"><b>Pan India</b><small>Delivery &amp; Installation</small></div>
-</div></div>
-  </header>
-  <main>
+  <div class="st cut rv" style="--d:.24s"><b>GI &#183; MS &#183; SS</b><small>All Sheet Fabrication</small></div>
+</div></div>  
+</header>
+<main>
 <section id="services"><div class="w">
   <div class="eb tk rv">What we do</div>
   <h2 class="rv">Complete <em>air</em><br>engineering</h2>
+  <p class="gh rv">Tap any service to view details.</p>
   <div class="sv">
-    <div class="cd cut rv"><span class="n tk">01</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s1"/></svg><b>HVAC &amp; AC Ducting</b><p>HVAC &amp; ducting contractors, AC duct manufacturer and AC duct dealer for offices, malls, hospitals and plants.</p></div>
-    <div class="cd cut rv" style="--d:.06s"><span class="n tk">02</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s5"/></svg><b>Plastic Air Coolers</b><p>Heavy-duty desert and commercial plastic air coolers supplied nationwide for dealers, factories, offices and institutions.</p><span class="bulk tk">Bulk Orders Only</span></div>
-    <div class="cd cut rv" style="--d:.12s"><span class="n tk">03</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s2"/></svg><b>Commercial Chimneys</b><p>Commercial chimney manufacturer, exhaust hoods and kitchen ducting for restaurants, hotels and canteens.</p></div>
-    <div class="cd cut rv"><span class="n tk">04</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s3"/></svg><b>Exhaust &amp; Fresh Air</b><p>Exhaust ducting contractors, fresh air ducting systems and ventilation system dealers for factories and basements.</p></div>
-    <div class="cd cut rv" style="--d:.06s"><span class="n tk">05</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s4"/></svg><b>GI, MS &amp; SS Fabrication</b><p>Ducting fabrication services and all Galvanised Iron (GI), Mild Steel (MS) &amp; Stainless Steel (SS) sheet work.</p></div>
-    <div class="cd cut rv" style="--d:.12s"><span class="n tk">06</span><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s6"/></svg><b>Air Washers &amp; Insulation</b><p>Industrial air washer machines, AC ducting insulation service (thermal &amp; acoustic) and regular maintenance.</p></div>
+    <div class="cd cut rv" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">01</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s1"/></svg>
+      <div class="cd-row"><b>HVAC &amp; AC Ducting</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>HVAC &amp; ducting contractors, AC duct manufacturer and AC duct dealer for offices, malls, hospitals and plants.</p></div></div>
+    </div>
+    <div class="cd cut rv" style="--d:.06s" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">02</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s5"/></svg>
+      <div class="cd-row"><b>Plastic Air Coolers</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>Heavy-duty desert and commercial plastic air coolers supplied across India for dealers, factories, offices and institutions.</p><span class="bulk tk">Bulk Orders Only</span></div></div>
+    </div>
+    <div class="cd cut rv" style="--d:.12s" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">03</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s2"/></svg>
+      <div class="cd-row"><b>Commercial Chimneys</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>Commercial chimney manufacturer, exhaust hoods and kitchen ducting for restaurants, hotels and canteens.</p></div></div>
+    </div>
+    <div class="cd cut rv" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">04</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s3"/></svg>
+      <div class="cd-row"><b>Exhaust &amp; Fresh Air</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>Exhaust ducting contractors, fresh air ducting systems and ventilation system dealers for factories and basements.</p></div></div>
+    </div>
+    <div class="cd cut rv" style="--d:.06s" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">05</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s4"/></svg>
+      <div class="cd-row"><b>GI, MS &amp; SS Fabrication</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>Ducting fabrication services and all Galvanised Iron (GI), Mild Steel (MS) &amp; Stainless Steel (SS) sheet work.</p></div></div>
+    </div>
+    <div class="cd cut rv" style="--d:.12s" role="button" tabindex="0" aria-expanded="false">
+      <span class="n tk">06</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#s6"/></svg>
+      <div class="cd-row"><b>Air Washers &amp; Insulation</b><svg class="cd-ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+      <div class="cd-b"><div><p>Industrial air washer machines, AC ducting insulation service (thermal &amp; acoustic) and regular maintenance.</p></div></div>
+    </div>
   </div>
   <div class="tr tk rv" style="margin-top:22px">
     <span>Ducting Contractor</span>
@@ -176,7 +220,7 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
   <div class="pr">
     <div class="ps rv"><b>01 &#183; Design</b><p>Site survey, airflow planning and duct layout, so every space gets the air it needs.</p></div>
     <div class="ps rv"><b>02 &#183; Fabricate</b><p>Custom ducts, chimneys and hoods fabricated to your site measurements in GI, MS and SS sheet.</p></div>
-    <div class="ps rv"><b>03 &#183; Install &amp; Bulk Supply</b><p>All India installation for HVAC ducting, insulation &amp; air washers, plus nationwide bulk supply of plastic air coolers.</p></div>
+    <div class="ps rv"><b>03 &#183; Install &amp; Bulk Supply</b><p>All India installation for HVAC ducting, insulation &amp; air washers, plus bulk supply of plastic air coolers.</p></div>
     <div class="ps rv"><b>04 &#183; Maintain</b><p>Cleaning, insulation repairs and regular service for lasting comfort.</p></div>
   </div>
 </div></section>
@@ -204,7 +248,7 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
   <h2 class="rv">Your trusted partner<br>in <em>HVAC solutions</em></h2>
   <div class="ab">
     <div class="lg rv"><img src="images/logo-aerzon.jpg" alt="Aerzon Engineered Air Flow logo, since 2013, 13 years of experience in HVAC and ducting works"></div>
-    <div class="rv"><p class="ab-txt">Since 2013, Aerzon Engineered Airflow has served clients across All India—specialising first in HVAC &amp; ducting contracting, AC duct &amp; commercial chimney manufacturing, GI/MS/SS sheet work, duct insulation and air washer machines, alongside nationwide bulk supply of plastic air coolers.</p>
+    <div class="rv"><p class="ab-txt">Since 2013, Aerzon Engineered Airflow has served clients across All India—specialising first in HVAC &amp; ducting contracting, AC duct &amp; commercial chimney manufacturing, GI/MS/SS sheet work, duct insulation and air washer machines, alongside bulk supply of plastic air coolers.</p>
     <div class="tr tk"><span>Quality</span><span>Innovation</span><span>Efficiency</span></div></div>
   </div>
 </div></section>
@@ -218,7 +262,7 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
       <a class="ci rv" href="mailto:airflowaerzonengineered@gmail.com"><svg class="brand-svg" aria-hidden="true"><use href="#ic-gm"/></svg><div><small>Email</small><b style="font-size:clamp(12px,3.6vw,16px)">airflowaerzonengineered@gmail.com</b></div></a>
       <a class="ci rv" href="https://www.google.com/maps/search/?api=1&amp;query=Aerzon+Engineered+Airflow+Sangam+Vihar+New+Delhi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#p3"/></svg><div><small>Office Address (All India Service)</small><b>Ground Floor, Kh. No. 39/1, Street No. 5, Sangam Vihar, Near Milk Dairy, New Delhi &#8211; 110084</b></div></a>
       <div class="soc rv">
-        <a class="ig" href="https://www.instagram.com/aerzon_engineereed_airflow/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-ig"/></svg>Instagram @aerzon_engineereed_airflow</a>
+        <a class="ig" href="https://www.instagram.com/aerzon_engineereed_airflow/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-ig"/></svg>Instagram</a>
         <a class="fb" href="https://www.facebook.com/share/1CLnKmjMXC/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-fb"/></svg>Facebook</a>
       </div>
     </div>
@@ -233,7 +277,7 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
   </div>
 </div></section>
   </main>
-  <footer class="ft"><div class="w">Aerzon Engineered Airflow &#183; All India HVAC &amp; Ducting &#183; Plastic Air Coolers (Bulk Only)<br>Nationwide Fabrication, Supply &amp; Installation &#183; GI, MS &amp; SS Sheet Work<br><span class="tk" style="color:var(--gd)">Quality &#183; Innovation &#183; Efficiency</span></div></footer>
+  <footer class="ft"><div class="w">Aerzon Engineered Airflow &#183; All India HVAC &amp; Ducting &#183; Plastic Air Coolers (Bulk Only)<br>Fabrication, Supply &amp; Installation &#183; GI, MS &amp; SS Sheet Work<br><span class="tk" style="color:var(--gd)">Quality &#183; Innovation &#183; Efficiency</span></div></footer>
 <div class="bar"><a class="btn bg1 sm" href="tel:+919266959593">Call</a><a class="btn bg2 sm" href="https://wa.me/919266959593" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ic-wa"/></svg>WhatsApp</a></div>
 
 <div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="btn bg3 sm x" id="lx">Close</button><img id="li" alt=""><p id="lc"></p><div class="nx"><button class="btn bg3 sm" id="lp">Prev</button><button class="btn bg3 sm" id="ln">Next</button></div></div>
@@ -241,18 +285,25 @@ html[data-theme="light"] .lbx .bg3{background:rgba(255,255,255,.15);color:#fff}
 <script src="js/script.js" defer></script>
 <script>
 (function(){
-  var btn=document.getElementById('thBtn');
-  if(!btn)return;
-  btn.addEventListener('click',function(){
-    var root=document.documentElement;
-    var isLight=root.getAttribute('data-theme')==='light';
-    if(isLight){
-      root.removeAttribute('data-theme');
-      try{localStorage.setItem('aerzon-theme','dark');}catch(e){}
-    }else{
-      root.setAttribute('data-theme','light');
-      try{localStorage.setItem('aerzon-theme','light');}catch(e){}
+  var th=document.getElementById('thBtn');
+  if(th){
+    th.addEventListener('click',function(){
+      var r=document.documentElement;
+      var l=r.getAttribute('data-theme')==='light';
+      if(l){r.removeAttribute('data-theme');try{localStorage.setItem('aerzon-theme','dark');}catch(e){}}
+      else{r.setAttribute('data-theme','light');try{localStorage.setItem('aerzon-theme','light');}catch(e){}}
+    });
+  }
+  var cards=document.querySelectorAll('#services .cd');
+  cards.forEach(function(c){
+    function toggle(){
+      var o=c.classList.toggle('open');
+      c.setAttribute('aria-expanded',o?'true':'false');
     }
+    c.addEventListener('click',toggle);
+    c.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}
+    });
   });
 })();
 </script>
